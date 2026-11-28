@@ -1,0 +1,80 @@
+{
+  "brand": "FORSSATI",
+  "brandAr": "فرصتي",
+  "nav": {
+    "jobs": "Emplois",
+    "gigs": "Missions Gig",
+    "academy": "Académie",
+    "companies": "Entreprises",
+    "ai": "Assistant IA",
+    "signIn": "Connexion",
+    "dashboard": "Tableau de bord",
+    "signOut": "Déconnexion"
+  },
+  "hero": {
+    "kicker": "Plateforme marocaine d’opportunités dans toutes les régions",
+    "title": "Trouvez votre prochaine opportunité au Maroc en toute confiance",
+    "subtitle": "Emplois durables ou temporaires, missions freelance et formations certifiantes. Les candidats ne paient jamais pour postuler.",
+    "searchPlaceholder": "Poste, compétence ou entreprise...",
+    "allCities": "Toutes les villes",
+    "allContracts": "Tous les contrats",
+    "searchButton": "Rechercher",
+    "candidateCta": "Créer mon profil candidat",
+    "employerCta": "Publier une offre"
+  },
+  "home": {
+    "categoriesTitle": "Secteurs les plus demandés",
+    "latestJobsTitle": "Dernières opportunités vérifiées",
+    "viewAllJobs": "Voir toutes les offres",
+    "featuredCompaniesTitle": "Entreprises au Maroc",
+    "academyTitle": "Formations FORSSATI Academy",
+    "howItWorksTitle": "Comment fonctionne FORSSATI",
+    "step1Title": "Créez votre profil professionnel",
+    "step1Desc": "Ajoutez vos compétences, votre CV et choisissez votre niveau de confidentialité.",
+    "step2Title": "Explorez les offres gratuitement",
+    "step2Desc": "Filtrez par ville, région et contrat avec un score de correspondance transparent.",
+    "step3Title": "Suivez vos candidatures",
+    "step3Desc": "Recevez des notifications en direct sur l’avancement et les entretiens.",
+    "safetyTitle": "Confiance et prévention des fraudes",
+    "safetyBody": "L’accès aux offres est 100 % gratuit pour les candidats. Nous vérifions les employeurs (ICE/RC) et modérons les annonces avant publication."
+  },
+  "contracts": {
+    "full_time": "Temps plein",
+    "part_time": "Temps partiel",
+    "temporary": "Temporaire",
+    "seasonal": "Saisonnier",
+    "internship": "Stage",
+    "remote": "Télétravail",
+    "public_sector": "Secteur public"
+  },
+  "common": {
+    "verified": "Entreprise vérifiée",
+    "unverified": "Vérification en cours",
+    "demoLabel": "Contenu démo",
+    "remoteBadge": "Télétravail",
+    "free": "Gratuit",
+    "mad": "MAD",
+    "save": "Enregistrer",
+    "saved": "Enregistrée",
+    "apply": "Postuler",
+    "applied": "Candidature envoyée",
+    "report": "Signaler",
+    "loading": "Chargement...",
+    "noResults": "Aucune opportunité ne correspond à vos critères.",
+    "resetFilters": "Réinitialiser les filtres",
+    "installApp": "Installer l’app",
+    "offlineBanner": "Mode hors ligne — données en cache affichées.",
+    "previous": "Précédent",
+    "next": "Suivant"
+  },
+  "footer": {
+    "about": "À propos",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "safety": "Sécurité & Anti-fraude",
+    "privacy": "Confidentialité",
+    "terms": "Conditions d’utilisation",
+    "cookies": "Préférences cookies",
+    "copyright": "FORSSATI — فرصتي · Plateforme marocaine d’opportunités"
+  }
+}

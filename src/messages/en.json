@@ -1,0 +1,80 @@
+{
+  "brand": "FORSSATI",
+  "brandAr": "فرصتي",
+  "nav": {
+    "jobs": "Jobs",
+    "gigs": "Gig Tasks",
+    "academy": "Academy",
+    "companies": "Companies",
+    "ai": "AI Assistant",
+    "signIn": "Sign In",
+    "dashboard": "Dashboard",
+    "signOut": "Sign Out"
+  },
+  "hero": {
+    "kicker": "Moroccan Opportunities Platform across all 12 regions",
+    "title": "Connect with verified jobs, gigs, and skills across Morocco",
+    "subtitle": "Permanent roles, seasonal work, local services, and accredited training. Job seekers never pay to access or apply for opportunities.",
+    "searchPlaceholder": "Job title, skill, or company name...",
+    "allCities": "All cities",
+    "allContracts": "All contracts",
+    "searchButton": "Search Jobs",
+    "candidateCta": "Build Candidate Profile",
+    "employerCta": "Post an Opportunity"
+  },
+  "home": {
+    "categoriesTitle": "Popular Job Categories",
+    "latestJobsTitle": "Latest Verified Opportunities",
+    "viewAllJobs": "Browse all jobs",
+    "featuredCompaniesTitle": "Companies in Morocco",
+    "academyTitle": "FORSSATI Academy Training",
+    "howItWorksTitle": "How FORSSATI Works",
+    "step1Title": "Create a complete profile",
+    "step1Desc": "Add your skills, upload your CV privately, and choose who can view your profile.",
+    "step2Title": "Discover opportunities for free",
+    "step2Desc": "Filter by Moroccan city, region, salary, and contract with transparent skill matching.",
+    "step3Title": "Track every application",
+    "step3Desc": "Follow real-time status updates, employer notes, and interview schedules.",
+    "safetyTitle": "Safety & Anti-Fraud Protection",
+    "safetyBody": "Job seekers never pay fees on FORSSATI. Employers undergo ICE/RC verification and listings are moderated before publishing."
+  },
+  "contracts": {
+    "full_time": "Full-time",
+    "part_time": "Part-time",
+    "temporary": "Temporary",
+    "seasonal": "Seasonal",
+    "internship": "Internship",
+    "remote": "Remote",
+    "public_sector": "Public sector"
+  },
+  "common": {
+    "verified": "Verified company",
+    "unverified": "Pending verification",
+    "demoLabel": "Demo listing",
+    "remoteBadge": "Remote",
+    "free": "Free",
+    "mad": "MAD",
+    "save": "Save",
+    "saved": "Saved",
+    "apply": "Apply Now",
+    "applied": "Applied",
+    "report": "Report Fraud",
+    "loading": "Loading...",
+    "noResults": "No opportunities match your current filters.",
+    "resetFilters": "Reset filters",
+    "installApp": "Install App",
+    "offlineBanner": "Offline mode — showing cached content.",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "footer": {
+    "about": "About FORSSATI",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "safety": "Safety & Fraud Prevention",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "cookies": "Cookie & Privacy Preferences",
+    "copyright": "FORSSATI — فرصتي · Moroccan Opportunities Platform"
+  }
+}
