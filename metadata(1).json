@@ -1,0 +1,6 @@
+{
+  "name": "FORSSATI — فرصتي",
+  "description": "Moroccan Opportunities Platform connecting people in Morocco with verified jobs, temporary work, professional training, and career tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
