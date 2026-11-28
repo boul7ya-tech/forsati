@@ -4,6 +4,7 @@ import { apiFetch } from '../../lib/api';
 import { useI18n } from '../../i18n/I18nContext';
 import type { City, PageRoute, UserSession } from '../../types/forssati';
 import { EmptyState, LoadingRows, ReportModal } from '../../components/UIPrimitives';
+import gigImg from '../../assets/images/gig_artisan_freelance_1795896981316.jpg';
 
 interface GigPageProps {
   cities: City[];
@@ -117,7 +118,7 @@ export const GigPage: React.FC<GigPageProps> = ({ cities, user, onNavigate, onNo
         </div>
         <div className="lg:col-span-4">
           <img
-            src="/src/assets/images/gig_artisan_freelance_1795896981316.jpg"
+            src={gigImg}
             alt="Skilled Moroccan independent artisan and designer"
             referrerPolicy="no-referrer"
             className="w-full h-36 object-cover rounded-lg"

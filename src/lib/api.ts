@@ -1,3 +1,5 @@
+import { IS_STATIC_DEMO, demoFetch } from './demoApi';
+
 let authTokenInMemory: string | null = null;
 
 export function setAuthToken(token: string | null) {
@@ -12,6 +14,9 @@ export async function apiFetch<T = unknown>(
   url: string,
   options: RequestInit = {}
 ): Promise<T> {
+  if (IS_STATIC_DEMO) {
+    return (await demoFetch(url, options)) as T;
+  }
   const headers = new Headers(options.headers || {});
   if (authTokenInMemory) {
     headers.set('Authorization', `Bearer ${authTokenInMemory}`);

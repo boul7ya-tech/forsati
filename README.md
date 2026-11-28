@@ -42,3 +42,11 @@ npm run dev       # Start Express + Vite dev server on port 3000
 3. Run PostgreSQL RLS security verification checks:
    - `supabase/tests/rls_security_tests.sql`
 4. Verify live connection via `GET /api/health/supabase`.
+
+## GitHub Pages (static demo)
+GitHub Pages has no backend, so `.github/workflows/deploy-pages.yml` builds the app with
+`VITE_BASE=/forsati/` and `VITE_STATIC_DEMO=true`. In this mode `src/lib/demoApi.ts` answers every
+`/api/*` call from `public/demo-data.json` (writes are accepted but not saved).
+- Regenerate the snapshot: start `npm run dev`, then `node scripts/make-demo-snapshot.mjs`.
+- Demo logins: `employer@demo.forssati.ma` or `academy@demo.forssati.ma` / `Demo@Forssati2026`; registering any candidate works.
+- In the repo settings, set **Pages → Source: GitHub Actions**.

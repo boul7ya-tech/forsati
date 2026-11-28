@@ -32,6 +32,9 @@ import {
   JobCard,
   type JobCardItem,
 } from '../../components/UIPrimitives';
+import heroImg from '../../assets/images/hero_forssati_morocco_1795896979440.jpg';
+import companyImg from '../../assets/images/company_casablanca_hq_1795896982221.jpg';
+import academyImg from '../../assets/images/academy_morocco_workshop_1795896980346.jpg';
 
 interface HomePageProps {
   categories: JobCategory[];
@@ -276,7 +279,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             {!heroImgError ? (
               <div className="relative h-64 sm:h-80 lg:h-full min-h-[320px] rounded-xl overflow-hidden border border-white/15 bg-[#1A2D4D]">
                 <img
-                  src="/src/assets/images/hero_forssati_morocco_1795896979440.jpg"
+                  src={heroImg}
                   alt="Moroccan professionals collaborating at a modern workspace in Casablanca"
                   referrerPolicy="no-referrer"
                   onError={() => setHeroImgError(true)}
@@ -450,7 +453,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           <div className="rounded-xl overflow-hidden border border-[#E2E8F0] bg-white">
             <div className="relative h-44 bg-[#101D33]">
               <img
-                src="/src/assets/images/company_casablanca_hq_1795896982221.jpg"
+                src={companyImg}
                 alt="Corporate office building in Casablanca Finance City"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover"
@@ -492,7 +495,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           <div className="rounded-xl overflow-hidden border border-[#E2E8F0] bg-white">
             <div className="relative h-44 bg-[#101D33]">
               <img
-                src="/src/assets/images/academy_morocco_workshop_1795896980346.jpg"
+                src={academyImg}
                 alt="Professional training workshop in Rabat Morocco"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover"
